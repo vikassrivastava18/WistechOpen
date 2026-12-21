@@ -17,10 +17,12 @@ Add .env file in the backend directory and add following along with your OpenAI 
 ```
 OPENAI_API_KEY="Your OpenAI key"
 DATABASE_URL="postgresql://postgres:hello2020@localhost:5432/testdb"
-GPT_MODEL="gpt-4o"
+GPT_MODEL="gpt-6.2-sol"
+GPT_NANO="gpt-6.2-sol"
 SECRET_KEY="germkgndvalkrt45rtt3680983480@!@#&#^kjwjkklal2942947295001234111"
 ALGORITHM="HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES=30
+OPENROUTER_API_KEY="Open-router-key"
 ```
 
 ## Quick Start
