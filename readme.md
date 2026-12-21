@@ -1,6 +1,3 @@
-
-<img src="assets/tutor.png" alt="Socratic Dialogue Tutor" width="700"/>
-
 ## Key features
 - RAG based document answering functionality using FAISS and LangChain.
 - Socratic dialogue style tutor for learning concepts using LangGraph.
