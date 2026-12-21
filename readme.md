@@ -10,7 +10,7 @@
 <img src="assets/answer.png" alt="LangGraph workflow diagram" width="400"/>
 
 ## Configuration
-Add .env file in the backend directory and add following along with your OpenAI API key
+Add .env file in the backend directory (use .env.example) with your OpenAI and Open-router key.
 ```
 OPENAI_API_KEY="Your OpenAI key"
 DATABASE_URL="postgresql://postgres:hello2020@localhost:5432/testdb"
